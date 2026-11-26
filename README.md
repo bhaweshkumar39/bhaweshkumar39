@@ -1,108 +1,16 @@
-{
-  "_about": "Hand-kept facts for the profile. Each one has its source and the date it was read beside it. Numbers that change by themselves (contributions, streaks, repos, stars, downloads, X followers, videos, App Store data) are fetched by scripts/fetch.py and never typed here.",
-  "user": "ZazaGdev",
-  "created": {
-    "value": "2020-12-04",
-    "source": "GitHub API users/ZazaGdev, created_at (the account never changes it)",
-    "as_of": "2026-11-24"
-  },
-  "tagline": {
-    "value": "One solo developer building and shipping my own apps, in public.",
-    "source": "zazag.dev data.js, SITE.tagline",
-    "as_of": "2026-11-24"
-  },
-  "youtube_channel_id": {
-    "value": "UCYQo00czDdFJ3EnYxt2_SzA",
-    "source": "youtube.com/@zazagdev channel page",
-    "as_of": "2026-11-24"
-  },
-  "itunes": {
-    "martva": 6795477065,
-    "martva_country": "ge",
-    "source": "the apps' own App Store links",
-    "as_of": "2026-11-24"
-  },
-  "links": {
-    "source": "the owner's own profiles",
-    "as_of": "2026-11-24",
-    "youtube": {"label": "YouTube", "handle": "@zazagdev", "url": "https://www.youtube.com/@zazagdev"},
-    "x": {"label": "X", "handle": "@ZazaGDev", "url": "https://x.com/ZazaGDev"},
-    "linkedin": {"label": "LinkedIn", "handle": "", "url": "https://www.linkedin.com/in/zaza-gejadze-48b248226/"},
-    "site": {"label": "zazag.dev", "handle": "", "url": "https://zazag.dev"}
-  },
-  "martva_downloads": {
-    "value": "650+",
-    "source": "zazag.dev Martva page (Google Play and App Store together)",
-    "as_of": "2026-11-19"
-  },
-  "location": {
-    "value": "Tbilisi, Georgia",
-    "source": "github.com/ZazaGdev profile",
-    "as_of": "2026-11-24"
-  },
-  "apps_source": "zazag.dev app pages and the apps' repos, read 24 Nov 2026. Order: FocusShell, Editbay, Programmer Simulator, Martva.",
-  "apps": [
-    {
-      "id": "focusshell",
-      "name": "FocusShell",
-      "icon": "icons/focusshell.png",
-      "line": "One window for all your Claude Code projects.",
-      "status": "open source",
-      "chips": [["Electron", "lx"], ["Windows", "bd"], ["Claude Code", "x"]],
-      "fact": ["tag", "downloads", "stars"],
-      "tint": "lx",
-      "url": "https://github.com/ZazaGdev/FocusShell",
-      "repo": "FocusShell"
-    },
-    {
-      "id": "editbay",
-      "name": "Editbay",
-      "icon": "icons/editbay.png",
-      "line": "A free, local video editor. Every ZazaG Dev video is cut in it.",
-      "status": "open source",
-      "chips": [["TypeScript", "lx"], ["Electron", "bd"], ["MIT", "li"]],
-      "fact": ["tag", "downloads", "Win + Mac"],
-      "tint": "bd",
-      "url": "https://github.com/ZazaGdev/editbay",
-      "repo": "editbay"
-    },
-    {
-      "id": "programmer-simulator",
-      "name": "Programmer Simulator",
-      "icon": "icons/programmer-simulator.webp",
-      "line": "An iPhone game about vibe coding your way out of the family garage.",
-      "status": "in the works",
-      "chips": [["Unity", "rd"], ["iPhone", "yt"], ["Free", "li"]],
-      "fact": ["iPhone game", "Unity"],
-      "tint": "rd",
-      "url": "https://zazag.dev/apps/programmer-simulator/"
-    },
-    {
-      "id": "martva",
-      "name": "Martva",
-      "icon": "icons/martva.webp",
-      "line": "Georgian driving theory test: 1,572 questions, 5 languages, offline.",
-      "status": "Google Play + App Store",
-      "status_phone": "Play + App Store",
-      "chips": [["Android", "li"], ["iPhone", "yt"], ["5 languages", "x"]],
-      "fact": ["martva_downloads", "rating"],
-      "tint": "li",
-      "url": "https://zazag.dev/apps/martva/"
-    }
-  ],
-  "store_links": {
-    "martva_google_play": "https://play.google.com/store/apps/details?id=com.martva.app",
-    "martva_app_store": "https://apps.apple.com/us/app/martva-driving-license/id6795477065"
-  },
-  "more": [
-    {"name": "Showntask", "url": "https://github.com/ZazaGdev/Showntask"},
-    {"name": "Doodlebay", "url": "https://github.com/ZazaGdev/Doodlebay"},
-    {"name": "AI-fun", "url": "https://github.com/ZazaGdev/AI-fun"},
-    {"name": "EngineBakeoff", "url": "https://github.com/ZazaGdev/EngineBakeoff"}
-  ],
-  "now": [
-    "Programmer Simulator is in the works",
-    "FocusShell {focusshell_tag}: many Claude Code agents, one window"
-  ],
-  "now_source": "the owner's current work, read 24 Nov 2026"
-}
+## Social Profiles:
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/share/19CtZYezhw/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/bhawesh-kumar-77b44a360?utm_source=share_via&utm_content=profile&utm_medium=member_android) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bhavishlohana786@gmail.com) 
+
+# Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+# GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=bhaweshkumar39&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=bhaweshkumar39&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=bhaweshkumar39&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+
+
+<!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
