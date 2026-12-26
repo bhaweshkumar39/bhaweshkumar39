@@ -124,4 +124,37 @@ My practical learning repository covering Python, Data Analytics and Machine Lea
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=bhaweshkumar39&show_icons=true&hide_border=true&bg_color=080B20&title_color=22D3EE&icon_color=A78BFA&text_color=FFFFFF"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-l
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhaweshkumar39&layout=compact&hide_border=true&bg_color=080B20&title_color=22D3EE&text_color=FFFFFF"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=bhaweshkumar39&theme=tokyonight&hide_border=true&background=080B20&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE" width="85%"/>
+
+</div>
+
+🎓 Education
+
+Bachelor of Science in Computer Science
+
+Mehran University of Engineering and Technology (MUET)
+Jamshoro, Pakistan | Expected Graduation: 2028
+
+🤝 Let's Connect
+
+<div align="center">
+
+
+
+
+
+
+
+
+
+<br/>
+
+"Think. Learn. Build. Innovate." 🚀
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:172554,100:080B20&height=100&section=footer" width="100%"/>
+
+</div>
