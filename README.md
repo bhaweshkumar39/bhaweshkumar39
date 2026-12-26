@@ -1,223 +1,133 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B20,30:21134B,65:164E63,100:06B6D4&height=220&section=header&text=BHAWESH%20KUMAR&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20DATA%20SCIENCE%20%7C%20AI%20ENGINEERING&descSize=13&descAlignY=60&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B20,40:172554,100:0891B2&height=210&section=header&text=BHAWESH%20KUMAR&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20DATA%20SCIENCE&descSize=15&descAlignY=60&animation=fadeIn" width="100%"/>
 
 # Bhawesh Kumar
 
 ### AI/ML Engineer | Data Scientist | Data Analyst
 
-**Building intelligent systems. Exploring data. Creating real-world AI solutions.**
+*Learning, building and creating intelligent solutions.*
 
-<a href="https://github.com/bhaweshkumar39"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/bhawesh-kumar-77b44a360/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://portfolio-bhawesh.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/bhaweshkumar39)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/bhawesh-kumar-77b44a360/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel)](https://portfolio-bhawesh.vercel.app/)
 
-<img src="https://komarev.com/ghpvc/?username=bhaweshkumar39&label=PROFILE%20VISITORS&color=06B6D4&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=bhaweshkumar39&label=PROFILE%20VIEWS&color=0891B2&style=flat-square"/>
 
 </div>
 
 ---
 
-## ◈ 01. ABOUT ME
+## 👨‍💻 About Me
 
-Hi! I'm **Bhawesh Kumar**, a Computer Science undergraduate at **Mehran University of Engineering and Technology (MUET)**.
+I'm **Bhawesh Kumar**, a Computer Science undergraduate at **Mehran University of Engineering and Technology (MUET)**.
 
-I'm passionate about developing intelligent applications, solving analytical problems, and exploring the potential of Artificial Intelligence and Machine Learning.
+Passionate about Data Science, Artificial Intelligence and Machine Learning. I enjoy analyzing data, developing predictive models and building practical AI-powered applications.
 
-My journey combines programming, data analytics, predictive modeling, deep learning and AI-powered application development.
-
-- 🎓 Computer Science Undergraduate — MUET '28
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 🧠 Exploring Deep Learning and Neural Networks.
-- 📊 Working with Data Analytics and Predictive Modeling.
-- 🐍 Building applications using Python.
-- 🚀 Exploring LLMs, AI Agents and AI Engineering.
-
-> My philosophy: Learn the fundamentals, build practical projects, and turn knowledge into real-world solutions.
+- 🎓 BS Computer Science — MUET '28
+- 🤖 Machine Learning & Deep Learning
+- 📊 Data Analytics & Visualization
+- 🐍 Python Programming & Data Science
+- 🚀 AI Application Development
 
 ---
 
-## ◈ 02. TECHNOLOGY STACK
+## 🛠️ Technical Skills
 
-### Programming Languages
+**Programming Languages**
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp,mysql,html,css,js&theme=dark"/>
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-### Data Science & Analytics
+**Data Analytics & Visualization**
 
-<p>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-</p>
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel)
 
-### Machine Learning & Deep Learning
+**Machine Learning & AI**
 
-<p>
-<img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge"/>
-</p>
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square)
 
-### Web Development & Deployment
+**Development & Tools**
 
-<p>
-<img src="https://skillicons.dev/icons?i=flask,django,streamlit,git,github,vscode,vercel&theme=dark"/>
-</p>
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode)
 
-### Core Skills
+**Core Knowledge**
 
-| Category | Skills |
-|---|---|
-| Programming | Python, C++, SQL |
-| Data Analytics | Data Cleaning, EDA, Visualization |
-| Machine Learning | Regression, Classification, Clustering |
-| Deep Learning | ANN, CNN, Neural Networks |
-| Data Processing | Pandas, NumPy |
-| Visualization | Matplotlib, Seaborn, Power BI |
-| Computer Vision | OpenCV, MediaPipe |
-| Development | Flask, Streamlit, HTML, CSS |
-| AI Engineering | LLMs, AI APIs, AI Agents — learning |
+- Python Programming, SQL Queries & Joins
+- Data Cleaning, EDA & Data Visualization
+- Statistics & Feature Engineering
+- Regression, Classification & Clustering
+- Model Training, Testing & Evaluation
+- Neural Networks & Deep Learning Fundamentals
+- Computer Vision & Image Processing
+- Dashboard Development with Power BI
 
 ---
 
-## ◈ 03. FEATURED PROJECTS
+## 🚀 Featured Projects
 
-### 01 — AI Real-Time Gym Trainer
+### 🤖 AI Real-Time Gym Trainer
 
-An AI-powered fitness application that uses computer vision and pose estimation to support real-time workout monitoring.
+An AI-powered fitness application using computer vision and pose estimation.
 
-**Key Features**
-- Real-time human pose detection.
+- Real-time pose detection.
 - Exercise tracking and repetition counting.
-- Workout assistance.
-- Interactive fitness interface.
+- Interactive workout assistance.
 
-**Technologies:** Python, OpenCV, MediaPipe, Streamlit.
+**Tech:** Python, OpenCV, MediaPipe, Streamlit.
 
-<a href="https://github.com/bhaweshkumar39/AI-Gym-Assistant"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-06B6D4?style=for-the-badge&logo=github&logoColor=white"/></a>
+[![Repository](https://img.shields.io/badge/View_Project-GitHub-0891B2?style=flat-square&logo=github)](https://github.com/bhaweshkumar39/AI-Gym-Assistant)
 
-### 02 — Machine Learning & Data Science Journey
+### 📊 Data Science Journey
 
-A continuous learning repository containing practical implementations, notes and experiments in Data Science and Machine Learning.
+My practical learning repository covering Python, Data Analytics and Machine Learning.
 
-**Learning Areas**
-- Python for Data Science.
-- NumPy and Pandas.
-- Exploratory Data Analysis.
+- Python, NumPy & Pandas.
+- Data Cleaning and EDA.
+- Data Visualization.
 - Supervised Machine Learning.
-- Model evaluation and optimization.
+- Practice notebooks and notes.
 
-<a href="https://github.com/bhaweshkumar39/Data-Science-Journey"><img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-7C3AED?style=for-the-badge&logo=github&logoColor=white"/></a>
+[![Repository](https://img.shields.io/badge/View_Repository-GitHub-7C3AED?style=flat-square&logo=github)](https://github.com/bhaweshkumar39/Data-Science-Journey)
 
-### 03 — AI & Machine Learning Projects
+### 🌐 Personal Portfolio
 
-Practical AI/ML development and experimentation, including intelligent applications and computer vision solutions.
+Showcasing my technical skills, projects and development journey.
 
-**Focus Areas**
-- Predictive modeling.
-- Machine Learning algorithms.
-- Computer Vision.
-- AI-powered applications.
-- Model experimentation.
-
-### 04 — Personal Portfolio
-
-A professional portfolio showcasing my technical skills, projects, experience and development journey.
-
-<a href="https://portfolio-bhawesh.vercel.app/"><img src="https://img.shields.io/badge/VISIT_PORTFOLIO-06B6D4?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+[![Portfolio](https://img.shields.io/badge/Visit_Portfolio-Explore-0891B2?style=flat-square&logo=vercel)](https://portfolio-bhawesh.vercel.app/)
 
 ---
 
-## ◈ 04. CURRENT LEARNING & DEVELOPMENT
+## 📚 Currently Learning
 
-```python
-class BhaweshKumar:
-
-    def __init__(self):
-        self.role = "Aspiring AI/ML Engineer"
-
-        self.learning = [
-            "Advanced Python",
-            "Data Analytics",
-            "Machine Learning",
-            "Deep Learning",
-            "Neural Networks",
-            "LLMs and AI Agents",
-            "AI Engineering"
-        ]
-
-        self.goal = "Become a Data Scientist / AI-ML Engineer"
-
-    def build(self):
-        return "Turning knowledge into intelligent applications."
-```
+- Advanced Python & SQL
+- Machine Learning Algorithms
+- Deep Learning & Neural Networks
+- AI Engineering & LLMs
+- AI Agents and Automation
 
 ---
 
-## ◈ 05. GITHUB STATISTICS
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=bhaweshkumar39&show_icons=true&hide_border=true&bg_color=080B20&title_color=22D3EE&icon_color=A78BFA&text_color=FFFFFF&rank_icon=github"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=bhaweshkumar39&show_icons=true&hide_border=true&bg_color=080B20&title_color=22D3EE&icon_color=A78BFA&text_color=FFFFFF"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhaweshkumar39&layout=compact&hide_border=true&bg_color=080B20&title_color=22D3EE&text_color=FFFFFF"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=bhaweshkumar39&theme=tokyonight&hide_border=true&background=080B20&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE" width="85%"/>
-
-</div>
-
----
-
-## ◈ 06. CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhaweshkumar39&bg_color=080B20&color=22D3EE&line=A78BFA&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-
-</div>
-
----
-
-## ◈ 07. EDUCATION
-
-**Bachelor of Science in Computer Science**
-
-Mehran University of Engineering and Technology (MUET)  
-Jamshoro, Pakistan  
-Expected Graduation: 2028
-
----
-
-## ◈ 08. CONNECT WITH ME
-
-Interested in AI, Machine Learning, Data Science, collaboration and innovative technology projects?
-
-Let's connect!
-
-<div align="center">
-
-<a href="https://github.com/bhaweshkumar39"><img src="https://img.shields.io/badge/GitHub-Bhawesh_Kumar-181717?style=for-the-badge&logo=github"/></a>
-
-<a href="https://www.linkedin.com/in/bhawesh-kumar-77b44a360/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/></a>
-
-<a href="https://portfolio-bhawesh.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel"/></a>
-
-<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail"/></a>
-
-<br/><br/>
-
-### "Think Beyond Data. Build Beyond Limits." 🚀
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:21134B,100:080B20&height=120&section=footer"/>
-
-</div>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-l
