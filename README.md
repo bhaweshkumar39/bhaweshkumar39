@@ -18,21 +18,21 @@
 
 ---
 
-##  About Me
+## About Me
 
 I'm **Bhawesh Kumar**, a Computer Science undergraduate at **Mehran University of Engineering and Technology (MUET)**.
 
 Passionate about Data Science, Artificial Intelligence and Machine Learning. I enjoy analyzing data, developing predictive models and building practical AI-powered applications.
 
--  BS Computer Science — MUET '28
--  Machine Learning & Deep Learning
--  Data Analytics & Visualization
--  Python Programming & Data Science
--  AI Application Development
+- BS Computer Science — MUET '28
+- Machine Learning & Deep Learning
+- Data Analytics & Visualization
+- Python Programming & Data Science
+- AI Application Development
 
 ---
 
-##  Technical Skills
+## Technical Skills
 
 **Programming Languages**
 
@@ -80,9 +80,9 @@ Passionate about Data Science, Artificial Intelligence and Machine Learning. I e
 
 ---
 
-##  Featured Projects
+## Featured Projects
 
-###  AI Real-Time Gym Trainer
+### AI Real-Time Gym Trainer
 
 An AI-powered fitness application using computer vision and pose estimation.
 
@@ -94,7 +94,7 @@ An AI-powered fitness application using computer vision and pose estimation.
 
 [![Repository](https://img.shields.io/badge/View_Project-GitHub-0891B2?style=flat-square&logo=github)](https://github.com/bhaweshkumar39/AI-Gym-Assistant)
 
-###  Data Science Journey
+### Data Science Journey
 
 My practical learning repository covering Python, Data Analytics and Machine Learning.
 
@@ -106,9 +106,9 @@ My practical learning repository covering Python, Data Analytics and Machine Lea
 
 [![Repository](https://img.shields.io/badge/View_Repository-GitHub-7C3AED?style=flat-square&logo=github)](https://github.com/bhaweshkumar39/Data-Science-Journey)
 
+---
 
-
-##  Currently Learning
+## Currently Learning
 
 - Advanced Python & SQL
 - Machine Learning Algorithms
@@ -118,8 +118,48 @@ My practical learning repository covering Python, Data Analytics and Machine Lea
 
 ---
 
+## Education
 
+**Bachelor of Science in Computer Science**
 
+Mehran University of Engineering and Technology (MUET)
 
+Jamshoro, Pakistan
 
+Expected Graduation: 2028
 
+---
+
+## GitHub Statistics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=bhaweshkumar39&show_icons=true&hide_border=true&bg_color=080B20&title_color=22D3EE&icon_color=A78BFA&text_color=FFFFFF&rank_icon=github"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhaweshkumar39&layout=compact&hide_border=true&bg_color=080B20&title_color=22D3EE&text_color=FFFFFF"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=bhaweshkumar39&theme=tokyonight&hide_border=true&background=080B20&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE" width="85%"/>
+
+</div>
+
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhaweshkumar39&bg_color=080B20&color=22D3EE&line=A78BFA&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### Think. Learn. Build. Innovate.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:172554,100:080B20&height=100&section=footer" width="100%"/>
+
+</div>
