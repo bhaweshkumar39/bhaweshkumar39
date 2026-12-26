@@ -147,7 +147,7 @@ Expected Graduation: 2028
 
 
 
-### Think. Learn. Build. Innovate.
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:172554,100:080B20&height=100&section=footer" width="100%"/>
 
