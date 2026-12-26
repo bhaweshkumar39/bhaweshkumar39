@@ -144,19 +144,8 @@ Expected Graduation: 2028
 
 </div>
 
----
 
-## Contribution Activity
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhaweshkumar39&bg_color=080B20&color=22D3EE&line=A78BFA&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-
-</div>
-
----
-
-<div align="center">
 
 ### Think. Learn. Build. Innovate.
 
