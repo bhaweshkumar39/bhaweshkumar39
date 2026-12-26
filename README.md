@@ -132,16 +132,7 @@ My practical learning repository covering Python, Data Analytics and Machine Lea
 
 </div>
 
-🎓 Education
 
-Bachelor of Science in Computer Science
-
-Mehran University of Engineering and Technology (MUET)
-Jamshoro, Pakistan | Expected Graduation: 2028
-
-🤝 Let's Connect
-
-<div align="center">
 
 
 
