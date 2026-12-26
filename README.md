@@ -18,21 +18,21 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 I'm **Bhawesh Kumar**, a Computer Science undergraduate at **Mehran University of Engineering and Technology (MUET)**.
 
 Passionate about Data Science, Artificial Intelligence and Machine Learning. I enjoy analyzing data, developing predictive models and building practical AI-powered applications.
 
-- 🎓 BS Computer Science — MUET '28
-- 🤖 Machine Learning & Deep Learning
-- 📊 Data Analytics & Visualization
-- 🐍 Python Programming & Data Science
-- 🚀 AI Application Development
+-  BS Computer Science — MUET '28
+-  Machine Learning & Deep Learning
+-  Data Analytics & Visualization
+-  Python Programming & Data Science
+-  AI Application Development
 
 ---
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 **Programming Languages**
 
@@ -80,9 +80,9 @@ Passionate about Data Science, Artificial Intelligence and Machine Learning. I e
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
-### 🤖 AI Real-Time Gym Trainer
+###  AI Real-Time Gym Trainer
 
 An AI-powered fitness application using computer vision and pose estimation.
 
@@ -94,7 +94,7 @@ An AI-powered fitness application using computer vision and pose estimation.
 
 [![Repository](https://img.shields.io/badge/View_Project-GitHub-0891B2?style=flat-square&logo=github)](https://github.com/bhaweshkumar39/AI-Gym-Assistant)
 
-### 📊 Data Science Journey
+###  Data Science Journey
 
 My practical learning repository covering Python, Data Analytics and Machine Learning.
 
@@ -106,15 +106,9 @@ My practical learning repository covering Python, Data Analytics and Machine Lea
 
 [![Repository](https://img.shields.io/badge/View_Repository-GitHub-7C3AED?style=flat-square&logo=github)](https://github.com/bhaweshkumar39/Data-Science-Journey)
 
-### 🌐 Personal Portfolio
 
-Showcasing my technical skills, projects and development journey.
 
-[![Portfolio](https://img.shields.io/badge/Visit_Portfolio-Explore-0891B2?style=flat-square&logo=vercel)](https://portfolio-bhawesh.vercel.app/)
-
----
-
-## 📚 Currently Learning
+##  Currently Learning
 
 - Advanced Python & SQL
 - Machine Learning Algorithms
@@ -124,7 +118,7 @@ Showcasing my technical skills, projects and development journey.
 
 ---
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 <div align="center">
 
