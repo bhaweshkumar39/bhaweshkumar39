@@ -118,19 +118,7 @@ My practical learning repository covering Python, Data Analytics and Machine Lea
 
 ---
 
-##  GitHub Statistics
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=bhaweshkumar39&show_icons=true&hide_border=true&bg_color=080B20&title_color=22D3EE&icon_color=A78BFA&text_color=FFFFFF"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhaweshkumar39&layout=compact&hide_border=true&bg_color=080B20&title_color=22D3EE&text_color=FFFFFF"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=bhaweshkumar39&theme=tokyonight&hide_border=true&background=080B20&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE" width="85%"/>
-
-</div>
 
 
 
