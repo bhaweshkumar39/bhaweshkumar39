@@ -94,17 +94,7 @@ An AI-powered fitness application using computer vision and pose estimation.
 
 [![Repository](https://img.shields.io/badge/View_Project-GitHub-0891B2?style=flat-square&logo=github)](https://github.com/bhaweshkumar39/AI-Gym-Assistant)
 
-### Data Science Journey
 
-My practical learning repository covering Python, Data Analytics and Machine Learning.
-
-- Python, NumPy & Pandas.
-- Data Cleaning and EDA.
-- Data Visualization.
-- Supervised Machine Learning.
-- Practice notebooks and notes.
-
-[![Repository](https://img.shields.io/badge/View_Repository-GitHub-7C3AED?style=flat-square&logo=github)](https://github.com/bhaweshkumar39/Data-Science-Journey)
 
 ---
 
