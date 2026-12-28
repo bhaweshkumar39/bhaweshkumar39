@@ -64,23 +64,8 @@ An AI-powered fitness application combining computer vision and intelligent fitn
 
 [View Project](https://github.com/bhaweshkumar39/AI-Gym-Assistant)
 
-### Data Science Journey
 
-A collection of Machine Learning, Data Science, and AI notes, assignments, practical implementations, and projects.
 
-[View Repository](https://github.com/bhaweshkumar39/Data-Science-Journey)
-
-### Data Analytics Internship
-
-Practical data analytics projects and internship task implementations.
-
-[View Repository](https://github.com/bhaweshkumar39/Internship-Task)
-
-### Personal Portfolio
-
-My portfolio showcasing technical skills, projects, and experience.
-
-[Visit Portfolio](https://portfolio-bhawesh.vercel.app/)
 
 ---
 
